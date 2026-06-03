@@ -1,0 +1,172 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence (AI) is the simulation of human intelligence by machines, particularly computer systems. This involves learning from experience, recognizing patterns, understanding language, and making decisions. AI encompasses machine learning, deep learning, and natural language processing to create systems that can perform tasks that typically require human intelligence.",
+    "category": "Artificial Intelligence"
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed. It uses algorithms and statistical models to identify patterns in data and make predictions or decisions. Types include supervised learning, unsupervised learning, and reinforcement learning.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a specialized subset of machine learning based on artificial neural networks with multiple layers. It mimics the structure and function of biological neural networks in the brain. Deep learning excels at handling unstructured data like images, audio, and text, and is used in applications like computer vision and natural language processing.",
+    "category": "Deep Learning"
+  },
+  {
+    "question": "What are Neural Networks?",
+    "answer": "Neural Networks are computational systems inspired by biological neural networks found in animal brains. They consist of interconnected nodes (neurons) organized in layers. Each connection has a weight that is adjusted during training. Neural networks are fundamental to deep learning and can solve complex non-linear problems.",
+    "category": "Neural Networks"
+  },
+  {
+    "question": "What is Natural Language Processing?",
+    "answer": "Natural Language Processing (NLP) is a branch of AI focused on enabling computers to understand, interpret, and generate human language. It combines linguistics and machine learning to process text and speech. NLP applications include machine translation, sentiment analysis, chatbots, and question-answering systems.",
+    "category": "NLP"
+  },
+  {
+    "question": "What is Computer Vision?",
+    "answer": "Computer Vision is a field of AI that trains computers to interpret and understand the visual world using digital images and videos. It involves image processing, feature detection, and pattern recognition. Applications include facial recognition, object detection, medical imaging, autonomous vehicles, and image classification.",
+    "category": "Computer Vision"
+  },
+  {
+    "question": "What is Data Science?",
+    "answer": "Data Science is an interdisciplinary field that combines statistics, programming, and domain knowledge to extract insights from data. Data scientists collect, process, analyze, and visualize data to support decision-making. It involves machine learning, big data tools, and statistical analysis to uncover patterns and trends.",
+    "category": "Data Science"
+  },
+  {
+    "question": "What is Generative AI?",
+    "answer": "Generative AI refers to AI systems that can create new content such as text, images, audio, or code. Models like GPT and DALL-E use deep learning to generate human-like responses. Generative AI is used for content creation, code generation, image synthesis, and conversational AI applications.",
+    "category": "Generative AI"
+  },
+  {
+    "question": "What is the difference between Machine Learning and Deep Learning?",
+    "answer": "Machine Learning is a broader field that includes various algorithms for learning from data. Deep Learning is a specialized subset using neural networks with multiple layers. ML works well with structured data and simpler problems, while DL excels with unstructured data and complex patterns. DL requires more computational power and data.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What are the types of Machine Learning?",
+    "answer": "The three main types are: (1) Supervised Learning - learning from labeled data with known outcomes, used for classification and regression. (2) Unsupervised Learning - finding patterns in unlabeled data, used for clustering and dimensionality reduction. (3) Reinforcement Learning - learning through interaction and rewards/penalties, used in game AI and robotics.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is Python used for in AI and ML?",
+    "answer": "Python is the most popular programming language for AI and ML because it has extensive libraries like NumPy, Pandas, Scikit-learn, TensorFlow, and PyTorch. Python is easy to learn, has a large community, and provides excellent support for data manipulation, visualization, and model building. It's ideal for prototyping and production AI systems.",
+    "category": "Python"
+  },
+  {
+    "question": "What are popular Python libraries for Machine Learning?",
+    "answer": "Key Python ML libraries include: NumPy (numerical computing), Pandas (data manipulation), Matplotlib/Seaborn (visualization), Scikit-learn (traditional ML algorithms), TensorFlow (deep learning), PyTorch (neural networks), Keras (high-level deep learning API), and NLTK (natural language processing).",
+    "category": "Python"
+  },
+  {
+    "question": "What is supervised learning?",
+    "answer": "Supervised learning is a machine learning approach where the algorithm learns from labeled training data that includes both input features and target outputs. The model learns to map inputs to outputs based on examples. Common tasks include regression (predicting continuous values) and classification (predicting categories). Examples: email spam detection, house price prediction.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised learning is where the algorithm learns patterns from unlabeled data without predefined outputs. The system discovers hidden structures and relationships in the data. Main techniques include clustering (grouping similar items), dimensionality reduction, and anomaly detection. Examples: customer segmentation, image compression.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement Learning is a machine learning paradigm where an agent learns by interacting with an environment. It receives rewards for correct actions and penalties for incorrect ones. The agent learns to maximize cumulative rewards over time. Applications include game playing (AlphaGo), robotics, autonomous vehicles, and recommendation systems.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is a neural network layer?",
+    "answer": "A neural network layer is a set of interconnected neurons that process input data. Layers include: (1) Input Layer - receives raw input, (2) Hidden Layers - process information and learn features, (3) Output Layer - produces final predictions. Each layer contains weights and biases that are adjusted during training to minimize error.",
+    "category": "Neural Networks"
+  },
+  {
+    "question": "What is backpropagation?",
+    "answer": "Backpropagation is the algorithm used to train neural networks by calculating gradients of the loss function with respect to each weight. It works backwards through the network, computing how much each weight contributes to the error. These gradients are used to update weights in the direction that reduces error, improving model performance.",
+    "category": "Neural Networks"
+  },
+  {
+    "question": "What are convolutional neural networks?",
+    "answer": "Convolutional Neural Networks (CNNs) are specialized neural networks designed for processing grid-like data, especially images. They use convolutional layers that apply filters to detect features like edges and textures. CNNs are highly effective for image classification, object detection, and image segmentation due to their ability to capture spatial relationships.",
+    "category": "Computer Vision"
+  },
+  {
+    "question": "What are recurrent neural networks?",
+    "answer": "Recurrent Neural Networks (RNNs) are neural networks designed to process sequential data by maintaining a hidden state that captures information from previous inputs. They excel at tasks involving sequences like time series, language, and speech. Variants include LSTM and GRU, which address the vanishing gradient problem in traditional RNNs.",
+    "category": "Neural Networks"
+  },
+  {
+    "question": "What is tokenization in NLP?",
+    "answer": "Tokenization is the process of breaking down text into smaller units called tokens (words, sentences, or subwords). It's a fundamental step in NLP preprocessing. Tokenization helps the model understand text structure and is essential before applying word embeddings, POS tagging, or other NLP algorithms.",
+    "category": "NLP"
+  },
+  {
+    "question": "What is stemming and lemmatization?",
+    "answer": "Stemming and lemmatization are text preprocessing techniques to reduce words to their root form. Stemming removes prefixes and suffixes (e.g., 'running' → 'runn'), while lemmatization uses language knowledge to reduce words to their dictionary form (e.g., 'running' → 'run'). Lemmatization is more accurate but computationally expensive.",
+    "category": "NLP"
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF (Term Frequency-Inverse Document Frequency) is a numerical statistic measuring word importance in documents. TF measures how often a word appears in a document, while IDF measures how unique/rare the word is across documents. High TF-IDF scores indicate important words. It's widely used for information retrieval, text similarity, and feature extraction.",
+    "category": "Data Science"
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures the similarity between two vectors by calculating the cosine of the angle between them. It ranges from -1 to 1, where 1 means identical vectors, 0 means orthogonal, and -1 means opposite. It's widely used in NLP for comparing text documents, word embeddings, and finding similar items in recommendation systems.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "answer": "Overfitting occurs when a model learns the training data too well, including its noise and peculiarities, resulting in poor generalization to new data. The model has high training accuracy but low test accuracy. Techniques to prevent overfitting include: regularization, cross-validation, early stopping, dropout, and using more training data.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is cross-validation?",
+    "answer": "Cross-validation is a technique for assessing model performance on unseen data by partitioning the dataset into multiple subsets. K-fold cross-validation divides data into k folds, trains k models each using k-1 folds, and tests on the remaining fold. This provides more reliable performance estimates and helps detect overfitting.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is the confusion matrix?",
+    "answer": "A confusion matrix is a table showing the performance of a classification model on test data. It displays True Positives (TP), True Negatives (TN), False Positives (FP), and False Negatives (FN). From this, metrics like accuracy, precision, recall, and F1-score are calculated to evaluate classifier performance.",
+    "category": "Data Science"
+  },
+  {
+    "question": "What is gradient descent?",
+    "answer": "Gradient descent is an optimization algorithm that minimizes the loss function by iteratively moving in the direction of the steepest descent. It calculates the gradient (derivative) of the loss function and updates parameters in the opposite direction. Variants include batch GD, stochastic GD, and mini-batch GD, each with different computational trade-offs.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is a feature in machine learning?",
+    "answer": "A feature is an individual measurable attribute or property of the data used as input for machine learning models. Good features are relevant, independent, and informative. Feature engineering involves creating, selecting, and transforming features to improve model performance. High-quality features lead to better model accuracy and efficiency.",
+    "category": "Machine Learning"
+  },
+  {
+    "question": "What is dimensionality reduction?",
+    "answer": "Dimensionality reduction is the process of reducing the number of features in a dataset while retaining important information. Techniques include Principal Component Analysis (PCA), t-SNE, and feature selection. It reduces computational complexity, prevents overfitting, improves model efficiency, and helps with data visualization.",
+    "category": "Data Science"
+  },
+  {
+    "question": "What is object detection in computer vision?",
+    "answer": "Object detection is identifying and locating objects within an image or video. The system not only classifies what objects are present but also determines their positions using bounding boxes. Popular architectures include YOLO, R-CNN, and SSD. Applications include surveillance, autonomous vehicles, medical imaging, and augmented reality.",
+    "category": "Computer Vision"
+  },
+  {
+    "question": "What is transfer learning?",
+    "answer": "Transfer learning is a technique where a model trained on one task is adapted for a different but related task. Instead of training from scratch, you use pre-trained models as a starting point and fine-tune them on new data. This saves computational resources, requires less data, and often improves performance, especially in computer vision and NLP.",
+    "category": "Deep Learning"
+  },
+  {
+    "question": "What is an attention mechanism?",
+    "answer": "An attention mechanism allows models to focus on relevant parts of input data when making predictions. It computes weights indicating which input elements are most important for the current task. Transformers use multi-head attention mechanisms extensively. Attention mechanisms improve model interpretability and performance, especially in NLP and sequence-to-sequence tasks.",
+    "category": "Neural Networks"
+  },
+  {
+    "question": "What are transformers in AI?",
+    "answer": "Transformers are neural network architectures based on self-attention mechanisms, introduced in the 'Attention is All You Need' paper. They process sequential data in parallel rather than sequentially, making them efficient and powerful. Transformers form the basis of modern language models like GPT and BERT, achieving state-of-the-art results in NLP tasks.",
+    "category": "Neural Networks"
+  },
+  {
+    "question": "How do I get started with Python for AI?",
+    "answer": "Start by learning Python fundamentals (variables, loops, functions, OOP). Then install libraries like NumPy, Pandas, and Matplotlib. Learn basic statistics and linear algebra. Practice with beginner-friendly datasets on Kaggle. Follow tutorials for Scikit-learn for traditional ML. Gradually move to deep learning with TensorFlow/PyTorch. Join AI communities and work on projects.",
+    "category": "Python"
+  }
+]

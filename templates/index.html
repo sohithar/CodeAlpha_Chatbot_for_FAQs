@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI FAQ Chatbot - Professional NLP Solution</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h1 class="logo">
+            <span class="logo-icon">🤖</span>
+            <span class="logo-text">AI FAQ Chatbot</span>
+          </h1>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats-section">
+          <h3 class="section-title">📊 Statistics</h3>
+          <div class="stat-card">
+            <div class="stat-value" id="total-faqs">35</div>
+            <div class="stat-label">Total FAQs</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="chat-count">0</div>
+            <div class="stat-label">Questions Asked</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="categories-count">8</div>
+            <div class="stat-label">Categories</div>
+          </div>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="category-section">
+          <h3 class="section-title">🏷️ Categories</h3>
+          <select id="category-filter" class="category-select">
+            <option value="All">All Categories</option>
+          </select>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls-section">
+          <h3 class="section-title">⚙️ Controls</h3>
+          <button id="clear-chat-btn" class="btn btn-danger btn-full">
+            🗑️ Clear Chat
+          </button>
+          <button id="reset-btn" class="btn btn-info btn-full">🔄 Reset</button>
+        </div>
+
+        <!-- About -->
+        <div class="about-section">
+          <h3 class="section-title">ℹ️ About</h3>
+          <p class="about-text">
+            An intelligent FAQ chatbot powered by Natural Language Processing
+            (NLP) techniques. Uses TF-IDF and Cosine Similarity for smart
+            question matching.
+          </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="sidebar-footer">
+          <p class="footer-text">🚀 CodeAlpha AI Internship</p>
+          <p class="footer-text">Built with Python & Flask</p>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Header -->
+        <header class="header">
+          <div class="header-content">
+            <h1 class="header-title">🤖 AI FAQ Chatbot</h1>
+            <p class="header-subtitle">
+              Ask any question about AI, ML, Deep Learning, and Data Science
+            </p>
+          </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-wrapper">
+          <!-- Chat Section -->
+          <section class="chat-section">
+            <div class="chat-container">
+              <!-- Welcome Message -->
+              <div class="welcome-message" id="welcome-message">
+                <div class="welcome-card">
+                  <h2>👋 Welcome to AI FAQ Chatbot!</h2>
+                  <p>
+                    I'm an intelligent chatbot powered by Natural Language
+                    Processing. I can help you with questions about:
+                  </p>
+                  <ul class="welcome-list">
+                    <li>🤖 Artificial Intelligence</li>
+                    <li>🧠 Machine Learning & Deep Learning</li>
+                    <li>👁️ Computer Vision</li>
+                    <li>💬 Natural Language Processing</li>
+                    <li>📊 Data Science</li>
+                    <li>🐍 Python for AI</li>
+                    <li>📈 Neural Networks</li>
+                    <li>✨ Generative AI</li>
+                  </ul>
+                  <p class="welcome-footer">
+                    💡 Type your question below and I'll find the most relevant
+                    FAQ!
+                  </p>
+                </div>
+              </div>
+
+              <!-- Chat Messages -->
+              <div id="chat-messages" class="chat-messages"></div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+              <form id="chat-form" class="chat-form">
+                <div class="input-wrapper">
+                  <input
+                    type="text"
+                    id="user-input"
+                    class="chat-input"
+                    placeholder="Type your question here..."
+                    autocomplete="off"
+                  />
+                  <button type="submit" class="btn-send" id="send-btn">
+                    <span class="send-icon">📤</span>
+                    <span class="send-text">Send</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <!-- FAQ Browser Section -->
+          <section class="faq-section">
+            <h2 class="section-title">📚 FAQ Browser</h2>
+
+            <!-- Search -->
+            <div class="search-wrapper">
+              <input
+                type="text"
+                id="search-input"
+                class="search-input"
+                placeholder="🔍 Search FAQs..."
+              />
+            </div>
+
+            <!-- FAQ List -->
+            <div id="faq-list" class="faq-list">
+              <div class="loading-spinner">
+                <div class="spinner"></div>
+                <p>Loading FAQs...</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+          <p>💡 Tip: Ask specific questions for better results</p>
+          <p>🚀 AI FAQ Chatbot v1.0 | Created for CodeAlpha AI Internship</p>
+        </footer>
+      </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
